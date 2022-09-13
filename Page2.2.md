@@ -1,3 +1,3 @@
 Test2
 
-[Goo](child/Home)
+[Goo](child/another/Home)
